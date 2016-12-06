@@ -260,5 +260,6 @@ The following modules are created by their respective authors:
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/linuxguy467/MagicMirror/tree/develop/modules)
 
 Of course any and all credit for the MagicMirror project goes to
-[Michael Teeuw] https://github.com/MichMich
-Original Project: [MagicMirror] https://github.com/MichMich/MagicMirror
+- [Michael Teeuw] https://github.com/MichMich
+- Original Project: 
+ -- [MagicMirror] https://github.com/MichMich/MagicMirror
